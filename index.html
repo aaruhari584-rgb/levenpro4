@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 4</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        .container{
+            display:grid;
+            grid-template-areas:
+            "header header"
+            "sidebar content"
+            "footer footer";
+
+            grid-template-columns:250px 1fr;
+            grid-template-rows:80px 1fr 70px;
+            height:100vh;
+        }
+
+        .header{
+            grid-area:header;
+            background:steelblue;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .sidebar{
+            grid-area:sidebar;
+            background:lightgray;
+            padding:20px;
+        }
+
+        .content{
+            grid-area:content;
+            background:white;
+            padding:20px;
+        }
+
+        .footer{
+            grid-area:footer;
+            background:black;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .project{
+            border:1px solid black;
+            padding:15px;
+            margin-bottom:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>Abirami Portfolio</h2>
+    </div>
+
+    <div class="sidebar">
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+        </ul>
+
+        <br>
+
+        <h3>Social Links</h3>
+        <p>GitHub</p>
+        <p>LinkedIn</p>
+    </div>
+
+    <div class="content">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Project 1</h3>
+            <p>Profile Card Design</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>Admin Dashboard UI</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 3</h3>
+            <p>E-Commerce Layout</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Contact: abirami@email.com
+    </div>
+
+</div>
+
+</body>
+</html>
